@@ -12,7 +12,7 @@
     <name>leetfilter</name>
 
     <properties>
-        <java.version>21</java.version>
+        <java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
@@ -81,6 +81,11 @@
             </resource>
         </resources>
         <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.2</version>
+            </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
@@ -164,6 +169,12 @@
     </repositories>
 
     <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
+            <scope>test</scope>
+        </dependency>
 <!--        <dependency>-->
 <!--            <groupId>com.velocitypowered</groupId>-->
 <!--            <artifactId>velocity-api</artifactId>-->
@@ -175,7 +186,7 @@
             <artifactId>velocity</artifactId>
             <version>1.0</version>
             <scope>system</scope>
-            <systemPath>${project.basedir}/libs/velocity-3.5.0.jar</systemPath>
+            <systemPath>${project.basedir}/libs/velocity-4.3.2-26.4-rc-1.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>local.sample</groupId>

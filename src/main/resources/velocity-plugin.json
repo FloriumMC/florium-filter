@@ -1,6 +1,8 @@
 {
-  "id": "leetfilter",
-  "name": "LeetFilter",
-  "version": "${version}",
-  "main": "im.aloweeed.LeetFilter"
+  "id": "floriumfilter",
+  "name": "FloriumFilter",
+  "version": "${project.version}",
+  "main": "im.aloweeed.FloriumFilter",
+  "authors": ["aloweeed"],
+  "dependencies": [{"id": "limboapi", "optional": false}]
 }
